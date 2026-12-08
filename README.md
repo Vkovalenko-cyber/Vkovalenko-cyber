@@ -1,10 +1,10 @@
-# Привет, меня зовут Артем!
+# Привет, меня зовут Вадим !
 
 ---
 
 ### 👨‍💻 Обо мне:
 
-Я тестировщик и создатель курсов по различным направлениям тестирования. Основной домен - тестирование веб-приложений (front + back). У меня есть канал на YouTube с аудиторией более 158.000 человек. За время преподавательской деятельности обучил более 10.000 студентов на разных платформах.
+Я начинающий QA-инженер: прохожу обучение по тестированию, изучаю фронтенд (JS) и работу с API. Параллельно закладываю фундамент для движения в сторону кибербезопасности.
 
 - 📫 Как связаться со мной: [![LinkedIn Badge](https://img.shields.io/badge/-@artsiomrusau-blue?style=flat&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/artsiomrusau/) [![Gmail Badge](https://img.shields.io/badge/-Gmail-red?style=flat&logo=Gmail&logoColor=white)](mailto:qa.rusau@gmail.com)
 
