@@ -25,14 +25,15 @@
 
 ### 📁 Тестовая документация:
 
-<div>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" title="jira" alt="jira" width="40" height="40"/>&nbsp
-  <img src="https://commons.wikimedia.org/wiki/File:YouTrack_Icon.svg" title="youtrack" alt="youtrack" width="40" height="40"/>&nbsp
-  <img src="https://codahosted.io/packs/21236/unversioned/assets/LOGO/ba1091c59bab89cd2fd0f289622731fe16113d7b00905abe64759c313a4b73b76c1b0426076ed76cb74752234c734131df46992d5b8b48fc13e264240e4f7119f736cfeb64df36ded54b5cbf6198b9cadedf18dd0cac5c7dbcd16e6336c29363cd1292ba" title="testrail" alt="tetstrail" width="40" height="40"/>&nbsp
-  <img src="https://docs.testit.software/images/testit_logo_icon.png" title="test-it" alt="test-it" width="40" height="40"/>&nbsp
-  <img src="https://luna1.co/eb0187.png" title="qase" alt="qase" width="40" height="40"/>&nbsp
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" title="figma" alt="figma" width="40" height="40"/>&nbsp
-</div>
+| Документ | Описание | Ссылка |
+|---|---|---|
+| Анализ требований | Найденные противоречия, неоднозначности и пробелы в пользовательских историях | [Google Таблица](https://docs.google.com/spreadsheets/d/1iFV_GajgF91eN9V8BHgTITo1m6knzAH7IaXcWgCPjcQ/edit) |
+| Чек-лист | Чек-лист регистрации и авторизации (учебное задание, составлен, не выполнялся) | [Google Таблица](https://docs.google.com/spreadsheets/d/1_eLXAftGWudTNwMI6_FYO6Y4tddRUbFndRvIBNfusdI/edit) |
+| Тест-кейсы | 10 кейсов регистрации и авторизации (Qase) | [Репозиторий test-cases](https://github.com/Vkovalenko-cyber/test-cases) |
+| Мобильное тестирование | Чек-лист и тест-кейсы для приложения Shopping List | [Google Таблица](https://docs.google.com/spreadsheets/d/1vG2038epIvjkWuOcTybtLOyre7hN-gwdkzSgZTO5vZQ/edit) |
+| Отчёт о тестировании | Итоговый отчёт по Shopping List: 15 кейсов, 12 пройдено, 3 провалено | [Google Таблица](https://docs.google.com/spreadsheets/d/1uWgyyXxirCPymWel9UQzCS_Ouq4K8kbg/edit) |
+| Баг-репорты | 6 дефектов в YouTrack и 5 в Jira | [Репозиторий bug-reports](https://github.com/Vkovalenko-cyber/bug-reports) |
+
 
 ---
 
