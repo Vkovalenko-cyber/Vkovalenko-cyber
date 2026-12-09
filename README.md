@@ -62,14 +62,4 @@
 
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat) ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat) ![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat)
 
----
 
-<!-- ### 💻 Пройденные курсы:
-
-| Курсы                                                           | Дата              |
-| ----------------------------------------------------------------| :---------------: |
-| netology.ru/Старт в программировании                            | 02/2022 - 03/2022 |
-
---- -->
-
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=testrusau)
