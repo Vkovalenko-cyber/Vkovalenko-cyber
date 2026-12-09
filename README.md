@@ -52,10 +52,9 @@
 
 ### 💾 Работа с данными:
 
-<div>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" title="mysql" alt="mysql" width="40" height="40"/>&nbsp
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" title="mongodb" alt="mongodb" width="40" height="40"/>&nbsp
-</div>
+![DBeaver](https://img.shields.io/badge/-DBeaver-382923?style=flat) ![MongoDB](https://img.shields.io/badge/-MongoDB-116149?style=flat) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat)
+
+[SQL-запросы (JOIN и подзапросы)](https://github.com/Vkovalenko-cyber/sql-queries)
 
 ---
 
