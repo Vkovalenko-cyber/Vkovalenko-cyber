@@ -1,7 +1,5 @@
 # Hi, I'm Vadym!
 
-https://www.postman.com/vadimsunrise75-9049068/petstore-tests/collection/aoumtog/petstore-api-tests
-
 [Русская версия](README.ru.md)
 
 ---
@@ -40,6 +38,7 @@ Some linked documents are written in Russian, because the training application i
 | Test report | Final report for Shopping List: 15 cases, 12 passed, 3 failed | [Google Sheets](https://docs.google.com/spreadsheets/d/1uWgyyXxirCPymWel9UQzCS_Ouq4K8kbg/edit) |
 | Bug reports | 6 defects in YouTrack and 5 in Jira | [bug-reports repository](https://github.com/Vkovalenko-cyber/bug-reports) |
 | Exploratory testing | 5 localization, UI and text defects on a shopping website (in Russian) | [aliexpress](https://github.com/Vkovalenko-cyber/bug-reports/tree/main/aliexpress) |
+| API testing | Postman collection for Swagger Petstore: requests, variables and tests | [Postman](https://www.postman.com/vadimsunrise75-9049068/petstore-tests/collection/aoumtog/petstore-api-tests) |
 
 ---
 
