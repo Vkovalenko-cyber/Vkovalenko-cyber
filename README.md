@@ -7,7 +7,7 @@
 
 ### 🧑‍💻 About me:
 
-I am a junior QA engineer in training. I study manual testing, front-end basics (JavaScript) and API testing. I am also building a foundation for a future move into cybersecurity. I practice on training projects and improve my English every day.
+I am a junior QA engineer. I have completed software testing courses and practiced manual, web, mobile and API testing. My long-term goal is cybersecurity. I am improving my English every day.
 
 - 📫 How to reach me: [![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/vadim-cybersec-8ba200455) [![Telegram Badge](https://img.shields.io/badge/-@VK__CyberSec-26A5E4?style=flat&logo=Telegram&logoColor=white)](https://t.me/VK_CyberSec) [![Gmail Badge](https://img.shields.io/badge/-Gmail-red?style=flat&logo=Gmail&logoColor=white)](mailto:vadimsunrise75@gmail.com)
 
