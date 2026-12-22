@@ -1,4 +1,4 @@
-# Hi, I'm Vadim!
+# Hi, I'm Vadym!
 
 [Русская версия](README.ru.md)
 
