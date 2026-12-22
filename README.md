@@ -1,6 +1,8 @@
 # Hi, I'm Vadym!
 | Exploratory testing | 5 localization, UI and text defects on a shopping website (in Russian) | [aliexpress](https://github.com/Vkovalenko-cyber/bug-reports/tree/main/aliexpress) |
 
+https://www.postman.com/vadimsunrise75-9049068/petstore-tests/collection/aoumtog/petstore-api-tests
+
 [Русская версия](README.ru.md)
 
 ---
