@@ -1,4 +1,5 @@
 # Hi, I'm Vadym!
+| Exploratory testing | 5 localization, UI and text defects on a shopping website (in Russian) | [aliexpress](https://github.com/Vkovalenko-cyber/bug-reports/tree/main/aliexpress) |
 
 [Русская версия](README.ru.md)
 
